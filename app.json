@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Campus Cafe",
+    "slug": "campus-cafe-menu",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "campuscafe",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true }
+  }
+}
