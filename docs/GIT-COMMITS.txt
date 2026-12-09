@@ -1,0 +1,5 @@
+4b65ec5 (HEAD -> main) Q5: Recommend data storage and offline strategy
+c3ec54c Q4: Compare local and cloud database options
+9bd061b Q3: Add order count total and clear order behavior
+d972370 Q2: Add reusable menu card component
+30ae64d Q1: Build cafe menu with FlatList and empty state
