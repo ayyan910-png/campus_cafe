@@ -52,3 +52,7 @@ This ZIP contains a local Git repository with separate commits for Q1, Q2, Q3, Q
 4. Run `git push -u origin main`.
 
 Replace the URL with your own repository URL. The local commit author is a generic placeholder; if your instructor requires your name in the commit history, configure `git config user.name` and `git config user.email`, then recreate/amend the commits before pushing.
+
+## Q3 order behavior
+
+The order summary updates on every card tap. The **Clear Order** control resets the item count and amount to zero.
