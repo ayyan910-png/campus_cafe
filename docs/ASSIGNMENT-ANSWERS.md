@@ -54,3 +54,7 @@ The screen stores the order item count and total amount in the `items` and `tota
 - Supabase: https://supabase.com/docs
 - Cloud Firestore: https://firebase.google.com/docs/firestore
 - Firestore offline persistence: https://firebase.google.com/docs/firestore/manage-data/enable-offline
+
+### Q5 implementation decision summary
+
+The selected storage plan combines local AsyncStorage and SQLite with cloud Supabase. A local menu cache and pending-order outbox improve offline behavior; cloud confirmation remains authoritative.
