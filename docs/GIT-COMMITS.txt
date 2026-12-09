@@ -1,4 +1,5 @@
-4b65ec5 (HEAD -> main) Q5: Recommend data storage and offline strategy
+17ce411 (HEAD -> main) Add submission checklist and commit history
+4b65ec5 Q5: Recommend data storage and offline strategy
 c3ec54c Q4: Compare local and cloud database options
 9bd061b Q3: Add order count total and clear order behavior
 d972370 Q2: Add reusable menu card component
